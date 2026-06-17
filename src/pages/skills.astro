@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Banner from "../components/Banner.astro";
+import Skill from "../components/Skill.astro";
 import { Image } from "astro:assets";
 
 import codeIcon from "../images/icons/code.svg";
@@ -24,12 +25,14 @@ import LinodeIcon from "../images/icons/linode.svg";
 import StatamicIcon from "../images/icons/statamic.svg";
 import WordpressIcon from "../images/icons/wordpress-icon.svg";
 import CraftIcon from "../images/icons/craftcms.svg";
+import ShopifyIcon from "../images/icons/shopify.svg";
+import StoryblokIcon from "../images/icons/storyblok.svg";
 ---
 
 <Layout title="Skills - Cj Brown">
   <Banner
     title="Skills / Tech Stack"
-    copy="Below is a list of the languages, frameworks, tools and services I've used in my career as a developer. I'm lucky to have been exposed to a wide variety of tools and it would be a loooong list to include them all!"
+    copy="Below is a list of the languages, frameworks, tools and services I've used in my career as a developer. I'm lucky to have been exposed to a wide variety of tools, so the below is just a snap-shot - it would be a loooong list to include them all!"
   />
 
   <section class="c-section">
@@ -42,54 +45,36 @@ import CraftIcon from "../images/icons/craftcms.svg";
               Content Management Systems
             </h4>
             <div class="o-stack o-stack--sm">
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={StatamicIcon}
-                      alt="Laravel"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">Statamic</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={WordpressIcon}
-                      alt="Laravel"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">WordPress</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={CraftIcon} alt="Laravel" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Craft CMS</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={LaravelIcon}
-                      alt="Laravel"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">Perch CMS</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
+              <Skill 
+                skill="Statamic"
+                experience="Production"
+                icon={StatamicIcon}
+              />
+              <Skill 
+                skill="WordPress"
+                experience="Production"
+                icon={WordpressIcon}
+              />
+              <Skill 
+                skill="Craft CMS"
+                experience="Production"
+                icon={CraftIcon}
+              />
+              <Skill 
+                skill="Storyblok"
+                experience="Production"
+                icon={StoryblokIcon}
+              />
+              <Skill 
+                skill="Shopify"
+                experience="Production"
+                icon={ShopifyIcon}
+              />
+              <Skill 
+                skill="Perch CMS"
+                experience="Production"
+                icon={LaravelIcon}
+              />
             </div>
           </aside>
         </div>
@@ -100,83 +85,44 @@ import CraftIcon from "../images/icons/craftcms.svg";
               Frameworks
             </h4>
             <div class="o-stack o-stack--sm">
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={LaravelIcon}
-                      alt="LAravel"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">Laravel</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={VueIcon} alt="Vue" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Vue (v2)</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={LivewireIcon}
-                      alt="Laravel Livewire"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">Livewire</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={AlpineIcon}
-                      alt="AlpineJS"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">AplineJS</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
+              <Skill 
+                skill="Laravel"
+                experience="Production"
+                icon={LaravelIcon}
+              />
+              <Skill 
+                skill="Vue"
+                experience="Production"
+                icon={VueIcon}
+              />
+              <Skill 
+                skill="React"
+                experience="Production"
+                icon={ReactIcon}
+              />
+              <Skill 
+                skill="Laravel Livewire"
+                experience="Production"
+                icon={LivewireIcon}
+              />
+              <Skill 
+                skill="AlpineJS"
+                experience="Production"
+                icon={AlpineIcon}
+              />
+            
+              <div class="c-aside__br"></div>
+              <Skill 
+                skill="Astro"
+                experience="Personal"
+                icon={AstroIcon}
+              />
               <span class="c-aside__br"></span>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={ReactIcon} alt="React" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">React</h5>
-                </div>
-                <span class="c-aside__experience"> Personal </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={AstroIcon} alt="Astro" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Astro</h5>
-                </div>
-                <span class="c-aside__experience"> Personal </span>
-              </div>
-              <span class="c-aside__br"></span>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={SvelteIcon} alt="Svelte" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Svelte</h5>
-                </div>
-                <span class="c-aside__experience"> Hobbyist </span>
-              </div>
+              <Skill 
+                skill="Svelte"
+                experience="Hobbyist"
+                icon={SvelteIcon}
+              />
             </div>
           </aside>
         </div>
@@ -187,60 +133,36 @@ import CraftIcon from "../images/icons/craftcms.svg";
               Project Tools
             </h4>
             <div class="o-stack o-stack--sm">
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={DockerIcon} alt="Docker" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Docker</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={NpmIcon} alt="PHP" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">NPM</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={ComposerIcon} alt="PHP" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Composer</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={WebpackIcon} alt="PHP" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Webpack</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={LaravelIcon} alt="PHP" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Laravel Mix</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={ViteIcon} alt="PHP" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Vite</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
+              <Skill 
+                skill="Docker"
+                experience="Production"
+                icon={DockerIcon}
+              />
+              <Skill 
+                skill="NPM / Node"
+                experience="Production"
+                icon={NpmIcon}
+              />
+              <Skill 
+                skill="Composer"
+                experience="Production"
+                icon={ComposerIcon}
+              />
+              <Skill 
+                skill="Webpack"
+                experience="Production"
+                icon={WebpackIcon}
+              />
+              <Skill 
+                skill="Laravel Mix"
+                experience="Production"
+                icon={LaravelIcon}
+              />
+              <Skill 
+                skill="Vite"
+                experience="Production"
+                icon={ViteIcon}
+              />
             </div>
           </aside>
         </div>
@@ -251,46 +173,26 @@ import CraftIcon from "../images/icons/craftcms.svg";
               Dev Ops
             </h4>
             <div class="o-stack o-stack--sm">
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image
-                      src={ForgeIcon}
-                      alt="Laravel Forge"
-                      class="c-aside__src"
-                    />
-                  </span>
-                  <h5 class="c-aside__name">Laravel Forge</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={AwsIcon} alt="AWS" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">AWS</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={LinodeIcon} alt="Linode" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">Linode</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
-              <div class="c-aside__item">
-                <div class="c-aside__header">
-                  <span class="c-aside__icon">
-                    <Image src={CpanelIcon} alt="cPanel" class="c-aside__src" />
-                  </span>
-                  <h5 class="c-aside__name">cPanel</h5>
-                </div>
-                <span class="c-aside__experience"> Production </span>
-              </div>
+              <Skill 
+                skill="Laravel Forge"
+                experience="Production"
+                icon={ForgeIcon}
+              />
+              <Skill 
+                skill="AWS"
+                experience="Production"
+                icon={AwsIcon}
+              />
+              <Skill 
+                skill="Linode"
+                experience="Production"
+                icon={LinodeIcon}
+              />
+              <Skill 
+                skill="cPanel"
+                experience="Production"
+                icon={CpanelIcon}
+              />
             </div>
           </aside>
         </div>

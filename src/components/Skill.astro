@@ -1,0 +1,75 @@
+---
+const {
+    skill,
+    experience,
+    icon
+} = Astro.props;
+
+import { Image } from "astro:assets";
+---
+
+<div class="c-skill">
+    <div class="c-skill__header">
+        <span class="c-skill__icon">
+            <Image
+            src={icon}
+            alt={skill}
+            class="c-skill__src"
+            />
+        </span>
+        <h5 class="c-skill__name">
+            { skill }
+        </h5>
+    </div>
+    <span class="c-skill__experience">
+        { experience }
+    </span>
+</div>
+
+<style>
+    .c-skill {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .c-skill__header {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+    }
+
+    .c-skill__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+        background-color: rgba(var(--dark), 0.5);
+
+        width: 38px;
+        height: 38px;
+    }
+
+    .c-skill__src {
+        display: block;
+
+        width: 24px;
+        height: 24px;
+    }
+
+    .c-skill__name {
+        margin: 0;
+
+        color: rgba(var(--light));
+        font-weight: 400;
+        font-size: 16px;
+    }
+
+    .c-skill__experience {
+        color: rgba(var(--text));
+        font-weight: 400;
+        font-size: 14px;
+    }
+</style>
