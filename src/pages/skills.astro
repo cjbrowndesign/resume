@@ -1,0 +1,202 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Banner from "../components/Banner.astro";
+import Skill from "../components/Skill.astro";
+import { Image } from "astro:assets";
+
+import codeIcon from "../images/icons/code.svg";
+
+import LaravelIcon from "../images/icons/laravel.svg";
+import LivewireIcon from "../images/icons/livewire.svg";
+import VueIcon from "../images/icons/vue.svg";
+import ReactIcon from "../images/icons/react.svg";
+import AstroIcon from "../images/icons/astro.svg";
+import SvelteIcon from "../images/icons/svelte.svg";
+import AlpineIcon from "../images/icons/alpine.svg";
+import NpmIcon from "../images/icons/npm.svg";
+import ComposerIcon from "../images/icons/composer.svg";
+import WebpackIcon from "../images/icons/webpack.svg";
+import ViteIcon from "../images/icons/vite.svg";
+import DockerIcon from "../images/icons/docker.svg";
+import ForgeIcon from "../images/icons/forge.svg";
+import AwsIcon from "../images/icons/aws.svg";
+import CpanelIcon from "../images/icons/cpanel.svg";
+import LinodeIcon from "../images/icons/linode.svg";
+import StatamicIcon from "../images/icons/statamic.svg";
+import WordpressIcon from "../images/icons/wordpress-icon.svg";
+import CraftIcon from "../images/icons/craftcms.svg";
+import ShopifyIcon from "../images/icons/shopify.svg";
+import StoryblokIcon from "../images/icons/storyblok.svg";
+---
+
+<Layout title="Skills - Cj Brown">
+  <Banner
+    title="Skills / Tech Stack"
+    copy="Below is a list of the languages, frameworks, tools and services I've used in my career as a developer. I'm lucky to have been exposed to a wide variety of tools, so the below is just a snap-shot - it would be a loooong list to include them all!"
+  />
+
+  <section class="c-section">
+    <div class="o-container">
+      <div class="o-stack o-stack--sm">
+        <div class="o-stack__item">
+          <aside class="c-aside c-aside--inline">
+            <h4 class="c-aside__title">
+              <Image src={codeIcon} alt="code" width="20" />
+              Content Management Systems
+            </h4>
+            <div class="o-stack o-stack--sm">
+              <Skill 
+                skill="Statamic"
+                experience="Production"
+                icon={StatamicIcon}
+              />
+              <Skill 
+                skill="WordPress"
+                experience="Production"
+                icon={WordpressIcon}
+              />
+              <Skill 
+                skill="Craft CMS"
+                experience="Production"
+                icon={CraftIcon}
+              />
+              <Skill 
+                skill="Storyblok"
+                experience="Production"
+                icon={StoryblokIcon}
+              />
+              <Skill 
+                skill="Shopify"
+                experience="Production"
+                icon={ShopifyIcon}
+              />
+              <Skill 
+                skill="Perch CMS"
+                experience="Production"
+                icon={LaravelIcon}
+              />
+            </div>
+          </aside>
+        </div>
+        <div class="o-stack__item">
+          <aside class="c-aside c-aside--inline">
+            <h4 class="c-aside__title">
+              <Image src={codeIcon} alt="code" width="20" />
+              Frameworks
+            </h4>
+            <div class="o-stack o-stack--sm">
+              <Skill 
+                skill="Laravel"
+                experience="Production"
+                icon={LaravelIcon}
+              />
+              <Skill 
+                skill="Vue"
+                experience="Production"
+                icon={VueIcon}
+              />
+              <Skill 
+                skill="React"
+                experience="Production"
+                icon={ReactIcon}
+              />
+              <Skill 
+                skill="Laravel Livewire"
+                experience="Production"
+                icon={LivewireIcon}
+              />
+              <Skill 
+                skill="AlpineJS"
+                experience="Production"
+                icon={AlpineIcon}
+              />
+            
+              <div class="c-aside__br"></div>
+              <Skill 
+                skill="Astro"
+                experience="Personal"
+                icon={AstroIcon}
+              />
+              <span class="c-aside__br"></span>
+              <Skill 
+                skill="Svelte"
+                experience="Hobbyist"
+                icon={SvelteIcon}
+              />
+            </div>
+          </aside>
+        </div>
+        <div class="o-stack__item">
+          <aside class="c-aside c-aside--inline">
+            <h4 class="c-aside__title">
+              <Image src={codeIcon} alt="code" width="20" />
+              Project Tools
+            </h4>
+            <div class="o-stack o-stack--sm">
+              <Skill 
+                skill="Docker"
+                experience="Production"
+                icon={DockerIcon}
+              />
+              <Skill 
+                skill="NPM / Node"
+                experience="Production"
+                icon={NpmIcon}
+              />
+              <Skill 
+                skill="Composer"
+                experience="Production"
+                icon={ComposerIcon}
+              />
+              <Skill 
+                skill="Webpack"
+                experience="Production"
+                icon={WebpackIcon}
+              />
+              <Skill 
+                skill="Laravel Mix"
+                experience="Production"
+                icon={LaravelIcon}
+              />
+              <Skill 
+                skill="Vite"
+                experience="Production"
+                icon={ViteIcon}
+              />
+            </div>
+          </aside>
+        </div>
+        <div class="o-stack__item">
+          <aside class="c-aside c-aside--inline">
+            <h4 class="c-aside__title">
+              <Image src={codeIcon} alt="code" width="20" />
+              Dev Ops
+            </h4>
+            <div class="o-stack o-stack--sm">
+              <Skill 
+                skill="Laravel Forge"
+                experience="Production"
+                icon={ForgeIcon}
+              />
+              <Skill 
+                skill="AWS"
+                experience="Production"
+                icon={AwsIcon}
+              />
+              <Skill 
+                skill="Linode"
+                experience="Production"
+                icon={LinodeIcon}
+              />
+              <Skill 
+                skill="cPanel"
+                experience="Production"
+                icon={CpanelIcon}
+              />
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

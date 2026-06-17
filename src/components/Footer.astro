@@ -2,6 +2,8 @@
 import { Image } from 'astro:assets';
 
 import buttonIcon from '../images/icons/download.svg';
+
+const date = new Date().getFullYear();
 ---
 
 <footer class="c-footer">
@@ -14,12 +16,12 @@ import buttonIcon from '../images/icons/download.svg';
                     </a>
                 </li>
                 <li class="c-footer__item">
-                    <a href="/resume/projects" class="c-footer__link">
+                    <a href="/resume/skills" class="c-footer__link">
                         Projects
                     </a>
                 </li>
                 <li class="c-footer__item">
-                    <a href="/resume/Cj-Resume-2025.pdf" target="_blank" class="c-footer__link">
+                    <a href="/resume/Cj_Brown_CV_Master.pdf" target="_blank" class="c-footer__link">
                         Download CV
                         <Image src={ buttonIcon } class="c-button__icon" alt="" width="16" />
                     </a>
@@ -27,7 +29,7 @@ import buttonIcon from '../images/icons/download.svg';
             </ul>
         </nav>
         <p class="c-footer__legal">
-            &copy; 2024 Cj Brown. All rights reserved.
+            &copy; { date } Cj Brown. All rights reserved.
         </p>
     </div>
 </footer>
@@ -37,6 +39,7 @@ import buttonIcon from '../images/icons/download.svg';
         border-top: 1px solid rgba(var(--border), 0.1);
         padding: 40px 0;
     }
+
     .c-footer__container {
         display: flex;
         align-items: center;
@@ -79,6 +82,7 @@ import buttonIcon from '../images/icons/download.svg';
         color: rgb(var(--light));
         font-size: 14px;
     }
+    
     @media screen and (max-width: 640px) {
         .c-footer__container {
             gap: 20px;
